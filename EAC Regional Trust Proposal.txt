@@ -1,0 +1,74 @@
+\documentclass[11pt, a4paper]{article}
+
+% --- UNIVERSAL PREAMBLE BLOCK ---
+\usepackage[a4paper, top=2.5cm, bottom=2.5cm, left=2cm, right=2cm]{geometry}
+\usepackage{fontspec}
+\usepackage[english, bidi=basic, provide=*]{babel}
+
+\babelprovide[import, onchar=ids fonts]{english}
+
+% Set default/Latin font to Sans Serif (Noto Sans)
+\babelfont{rm}{Noto Sans}
+
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection.}{0.5em}{}
+
+\title{\textbf{Engineering Regional Trust: A Systemic Firewall Approach to EAC Digital Trade Integrity}}
+\author{Sovereign Integrity Project (SIP) \\ in collaboration with the WAJIBU Institute}
+\date{May 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Digital trade within the East African Community (EAC) currently faces a systemic vulnerability: reliance on third-party algorithmic platforms that operate as ``Black Boxes.'' This proposal outlines a shift from guideline-based trust to \textbf{Architectural Integrity}. By implementing the Sovereign Integrity Project (SIP) framework, the EAC can establish the world's first hardware-secure regional trade environment. This approach utilizes Open Hardware (RISC-V), Zero-Knowledge Proofs (ZKP), and a decentralized \textit{3-of-5 Human Veto} to ensure that trade remains sovereign, fair, and resilient against algorithmic capture.
+\end{abstract}
+
+\section{The Challenge: The Credibility Deficit in EAC Trade}
+Traditional regulatory frameworks in the EAC are often reactive, attempting to govern digital spaces through non-binding guidelines. However, modern digital trade is driven by high-speed mathematical models—\textit{Echo Chambers 2.0}—that optimize for extraction rather than community resilience. This creates a ``Credibility Deficit'' where consumer data is harvested and trade flows are manipulated by foreign ``Glazier'' entities.
+
+\section{The Solution: A Regional Trust Architecture}
+We propose the implementation of a \textbf{Regional Trust Architecture} (RTA) based on the ``Silicon Ground.'' This is not a set of policies, but a technical infrastructure that hard-codes EAC values into the digital supply chain.
+
+\subsection{Silicon Sovereignty via RISC-V}
+Aligning with the \textit{Tanzania Mining Vision 2030}, we propose that the silicon used in EAC trade nodes be governed by the \textit{Kurukan Fuga Silicium}. By transitioning to Open Hardware (RISC-V), the EAC eliminates silicon-level backdoors, ensuring that trade algorithms are audited at the physical layer.
+
+\subsection{Verification without Surveillance (ZKP)}
+To protect business IP and consumer privacy, the RTA utilizes \textbf{Zero-Knowledge Proofs}. 
+\begin{itemize}
+    \item \textbf{Function:} A trade entity can prove it is compliant with EAC consumer protection laws without revealing its proprietary trade secrets.
+    \item \textbf{Impact:} Enables high-speed trade verification while maintaining absolute data sovereignty for EAC citizens.
+\end{itemize}
+
+\section{Governance: The 3-of-5 Human Veto}
+The EAC RTA is governed by a decentralized quorum. No automated trade decision impacting regional stability can execute without a \textbf{Fairness Certificate} signed by a 3-of-5 cryptographic quorum, consisting of:
+\begin{enumerate}
+    \item EAC Regional Lead (Regulatory)
+    \item WAJIBU Institute (Integrity Lead)
+    \item Youth/CSO Representative (Auditor)
+    \item Technical Lead (Hardware/Logic)
+    \item Heartbeat Seat (Marginalized Trader/Consumer)
+\end{enumerate}
+
+\section{Case Study: The Medical Integrity Node (MIN)}
+The RTA will be pioneered through the \textbf{Medical Integrity Node (MIN)}. As a ``Stress Test,'' the MIN will govern the trade of clinical algorithms and pharmaceutical data. 
+\begin{itemize}
+    \item \textbf{Goal:} Prove that if the EAC can protect digital trade in human health, it can secure any sector—from Fintech to cross-border retail.
+    \item \textbf{Mechanism:} Real-time auditing via the \textit{Glass Ledger} ensures pharmaceutical pricing and clinical data remain uncorrupted.
+\end{itemize}
+
+\section{Methodology: Training Citizen Auditors}
+Working with GIZ and WAJIBU, SIP will train a cohort of \textbf{Institutional Integrity Auditors}. These are not just tech-support; they are constitutional guardians who audit the ``Glass Ledger'' of how information and resources flow through their communities.
+
+\section{Conclusion}
+This proposal leapfrogs the EAC from a digital consumer to a global \textbf{Architect of Digital Trust}. By securing the logic of trade at the hardware level, the EAC ensures that its ``National Coffers'' and the sovereign rights of its citizens are protected by a Systemic Firewall that is as resilient as the earth from which its silica is mined.
+
+\end{document}

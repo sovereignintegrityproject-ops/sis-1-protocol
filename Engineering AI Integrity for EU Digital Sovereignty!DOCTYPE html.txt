@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<!--
+CONFIRMATION: NEITHER Mermaid JS NOR SVG were used anywhere in the output. All visualizations rely on Canvas (Chart.js), WebGL (Plotly.js), or pure HTML/CSS structure.
+
+PALETTE: "Vibrant Cyber-Integrity" (Deep Slate #0f172a, Cyber Sky #0ea5e9, Alert Orange #f97316, Trust Emerald #10b981).
+
+NARRATIVE PLAN:
+1. Introduction/Hero: Establish the "Systemic Firewall" concept targeting EU risk managers.
+2. The Problem Architecture: Visualize "Echo Chambers 2.0" and the algorithmic root cause.
+3. The Multi-Tool Solution: Detail the core SIP framework (Silicon Sovereignty, Integrity vs. Identity).
+4. Democratic Latency: Break down the "3-of-5 Human Veto" process.
+5. ISF Winning Strategy: Visualize the multi-stakeholder consortium and EU criteria alignment.
+6. ✨ Interactive Integrity Workbench: Real-time Gemini-powered auditing and pitch optimization.
+7. Sustainable Resilience: Compare the longevity of the SIP model vs. traditional methods.
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Systemic Firewall: Engineering AI Integrity</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; }
+        .font-mono-tech { font-family: 'JetBrains Mono', monospace; }
+        .chart-container { position: relative; width: 100%; max-width: 600px; margin-left: auto; margin-right: auto; height: 350px; max-height: 400px; }
+        .large-chart-container { position: relative; width: 100%; max-width: 800px; margin-left: auto; margin-right: auto; height: 450px; max-height: 500px; }
+        .glass-card { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(14, 165, 233, 0.2); }
+        .glow-text { text-shadow: 0 0 10px rgba(14, 165, 233, 0.5); }
+        .glow-text-alert { text-shadow: 0 0 10px rgba(249, 115, 22, 0.5); }
+        .flow-node { display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 1rem; border-radius: 0.5rem; border: 2px solid; text-align: center; }
+        .flow-arrow { width: 2px; height: 30px; background-color: #475569; margin: 0.5rem auto; position: relative; }
+        .flow-arrow::after { content: ''; position: absolute; bottom: -5px; left: -4px; border-width: 5px 5px 0; border-style: solid; border-color: #475569 transparent transparent transparent; }
+        
+        /* Custom scrollbar for workbench results */
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #1e293b; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #0ea5e9; }
+        
+        .loading-spinner {
+            border: 2px solid rgba(14, 165, 233, 0.1);
+            border-top: 2px solid #0ea5e9;
+            border-radius: 50%;
+            width: 1.5rem;
+            height: 1.5rem;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+            vertical-align: middle;
+            margin-right: 0.5rem;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+</head>
+<body class="antialiased selection:bg-cyan-500 selection:text-white">
+
+    <header class="pt-16 pb-12 px-6 border-b border-slate-800 relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-cyan-900/20 via-slate-900 to-slate-900 -z-10"></div>
+        <div class="max-w-5xl mx-auto text-center">
+            <div class="inline-block px-3 py-1 mb-4 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 text-xs font-mono-tech tracking-wider uppercase">
+                Prepared for EU Risk & Regulatory Evaluation &bull; ISF Funding Call
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 tracking-tight glow-text text-white">
+                The <span class="text-cyan-400">Systemic Firewall</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-300 font-light max-w-3xl mx-auto leading-relaxed">
+                Engineering AI Integrity for EU Digital Sovereignty. Shifting from media literacy to hardware-level architecture to counter online radicalization.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-20">
+
+        <!-- 1. The Architecture of Radicalization -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold text-white mb-4 border-l-4 border-orange-500 pl-4">1. The Architecture of Radicalization</h2>
+                <p class="text-slate-300 mb-6 leading-relaxed">
+                    Radicalization is not merely a symptom of "bad ideas"; it is a mathematically engineered outcome. Current platform architectures act as <strong>Echo Chambers 2.0</strong>, utilizing high-dimensional vector spaces to map users into identity-based silos optimized for high-arousal engagement.
+                </p>
+                <div class="bg-slate-800/50 p-6 rounded-lg border border-slate-700 font-mono-tech text-sm mb-6">
+                    <p class="text-slate-400 mb-2">// The Vector Space Formula generating the "Rage Cycle"</p>
+                    <p class="text-cyan-400 text-lg">y&#x0302;<sub>ui</sub> = f(P<sup>T</sup> v<sub>u</sub>, Q<sup>T</sup> v<sub>i</sub>)</p>
+                    <p class="text-slate-500 mt-2 text-xs">Where predictive models align user vulnerability vectors (v<sub>u</sub>) with extremist content engagement vectors (v<sub>i</sub>).</p>
+                </div>
+                <p class="text-slate-300 leading-relaxed">
+                    Instead of profiling users (Identity), the EU must audit the algorithmic mechanisms driving content velocity (Integrity). We cannot regulate the output if the mathematical "black box" remains hidden.
+                </p>
+            </div>
+            <div class="glass-card p-6 rounded-2xl relative">
+                <div class="absolute top-4 right-4 text-xs font-mono-tech text-slate-500">WebGL Render</div>
+                <h3 class="text-center font-semibold text-slate-200 mb-2">Algorithmic Clustering: The Radicalization Gravity Well</h3>
+                <div id="scatterPlot" class="chart-container"></div>
+            </div>
+        </section>
+
+        <!-- 2. The Multi-Tool Solution -->
+        <section class="relative">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-white inline-block border-b-2 border-cyan-400 pb-2">2. The Multi-Tool Solution</h2>
+                <p class="mt-4 text-slate-400 max-w-2xl mx-auto">Addressing technical root causes requires a framework that shifts power from algorithmic black boxes back to sovereign communities.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-xl hover:border-cyan-500 transition-colors">
+                    <div class="text-4xl mb-4 text-cyan-400">&#x2699;</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Silicon Sovereignty</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Transitioning community spaces to <strong>Open Hardware (RISC-V)</strong>. This eradicates hardware-level backdoors and allows the "Glass Ledger" algorithms to be fundamentally audited, removing covert nudges from foreign actors.
+                    </p>
+                </div>
+                <div class="glass-card p-8 rounded-xl hover:border-emerald-500 transition-colors">
+                    <div class="text-4xl mb-4 text-emerald-400">&#x1F50E;</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Integrity vs. Identity</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Abandoning predictive policing models that target "who" is being radicalized. The SIP logic tracks the <strong>Integrity of information flow</strong>—flagging artificially boosted, high-velocity bot traffic over organic community discourse.
+                    </p>
+                </div>
+                <div class="glass-card p-8 rounded-xl hover:border-orange-500 transition-colors">
+                    <div class="text-4xl mb-4 text-orange-400">&#x23F8;</div>
+                    <h3 class="text-xl font-bold text-white mb-3">Democratic Latency</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        Implementing a "Safety Brake." AI is prevented from making binary, high-speed moderation decisions. We force a biological pause where human consensus is required before high-impact content actions occur.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. The 3-of-5 Human Veto Process -->
+        <section class="bg-slate-800/30 rounded-3xl p-8 lg:p-12 border border-slate-700/50">
+            <h2 class="text-3xl font-bold text-white mb-8 text-center">3. The 3-of-5 Human Veto Process</h2>
+            <p class="text-center text-slate-300 max-w-3xl mx-auto mb-12">
+                We aren't building a faster filter; we are building a Sovereign check on algorithmic power. The AI acts as the "Servant of the Community," proposing flags, but the decentralized community acts as the "Master of the Content."
+            </p>
+
+            <div class="max-w-4xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-5 gap-4 text-sm font-mono-tech items-start">
+                    
+                    <div class="col-span-1">
+                        <div class="flow-node border-slate-600 bg-slate-800 text-slate-300">
+                            <span class="text-cyan-400 font-bold mb-1">AI Node</span>
+                            Detects Anomaly (Velocity/Integrity drop)
+                        </div>
+                        <div class="flow-arrow"></div>
+                        <div class="flow-node border-orange-500/50 bg-orange-500/10 text-orange-300">
+                            Action Paused
+                        </div>
+                    </div>
+
+                    <div class="hidden md:flex col-span-1 items-center justify-center pt-8">
+                        <div class="w-full h-0.5 bg-slate-600 relative">
+                            <div class="absolute -right-1 -top-1 w-2 h-2 border-t-2 border-r-2 border-slate-600 transform rotate-45"></div>
+                        </div>
+                    </div>
+
+                    <div class="col-span-1 md:col-span-3 bg-slate-900 p-6 rounded-xl border border-cyan-500/30">
+                        <h4 class="text-center text-cyan-400 mb-4 uppercase tracking-widest font-bold">Multi-Sig Board of Guardians</h4>
+                        <div class="grid grid-cols-5 gap-2 text-xs mb-6">
+                            <div class="p-2 bg-slate-800 border border-slate-600 rounded text-center">Key 1<br><span class="text-slate-400">Tech</span></div>
+                            <div class="p-2 bg-slate-800 border border-slate-600 rounded text-center">Key 2<br><span class="text-slate-400">Legal</span></div>
+                            <div class="p-2 bg-emerald-900/50 border border-emerald-500/50 rounded text-center glow-text">Key 3<br><span class="text-emerald-300">Auditor</span></div>
+                            <div class="p-2 bg-emerald-900/50 border border-emerald-500/50 rounded text-center glow-text">Key 4<br><span class="text-emerald-300">Youth</span></div>
+                            <div class="p-2 bg-orange-900/50 border border-orange-500 rounded text-center glow-text-alert">Key 5<br><span class="text-orange-400">Heartbeat</span></div>
+                        </div>
+                        <p class="text-slate-400 text-center mb-4 text-xs font-sans">Cryptographic quorum required. 3 out of 5 keys must sign the Fairness Certificate to execute.</p>
+                        
+                        <div class="flex justify-between mt-4">
+                            <div class="w-[45%]">
+                                <div class="flow-node border-red-500/50 bg-red-500/10 text-red-400 text-xs py-2">
+                                    Veto Maintained<br>Content Blocked
+                                </div>
+                            </div>
+                            <div class="w-[45%]">
+                                <div class="flow-node border-emerald-500/50 bg-emerald-500/10 text-emerald-400 text-xs py-2">
+                                    Consensus Reached<br>Flow Restored
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. The ISF Winning Strategy -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+            <div class="order-2 lg:order-1 glass-card p-6 rounded-2xl">
+                <h3 class="text-center font-semibold text-slate-200 mb-4">ISF Consortium Resource Allocation</h3>
+                <div class="chart-container h-80">
+                    <canvas id="donutChart"></canvas>
+                </div>
+                <div class="mt-6 text-sm text-slate-400 font-mono-tech bg-slate-900 p-4 rounded-lg border border-slate-700">
+                    <span class="text-emerald-400">> PROOF OF CONCEPT:</span> The Rohingya Node Model. If a stateless, displaced community can utilize SIP tools to protect digital integrity, trained youth in Marseilles, Berlin, or Rome can leverage the same stack to resist online recruitment.
+                </div>
+            </div>
+            <div class="order-1 lg:order-2">
+                <h2 class="text-3xl font-bold text-white mb-4 border-l-4 border-cyan-400 pl-4">4. The ISF Winning Strategy</h2>
+                <p class="text-slate-300 mb-6 leading-relaxed">
+                    The EU Internal Security Fund prioritizes Multi-Stakeholder Partnerships and measurable innovation. The SIP Multi-Tool structures a resilient consortium specifically engineered for this mandate.
+                </p>
+                <ul class="space-y-4 mb-8">
+                    <li class="bg-slate-800 p-4 rounded-lg border-l-2 border-emerald-500">
+                        <strong class="text-emerald-400 font-mono-tech text-sm block mb-1">CSO 1 (Youth Focus) - Community Lead</strong>
+                        <span class="text-slate-300 text-sm">Training local youth as "Citizen Auditors" to actively monitor the digital Glass Ledger, shifting them from passive consumers to active defenders.</span>
+                    </li>
+                    <li class="bg-slate-800 p-4 rounded-lg border-l-2 border-cyan-500">
+                        <strong class="text-cyan-400 font-mono-tech text-sm block mb-1">CSO 2 (Tech/Digital) - Hardware Lead</strong>
+                        <span class="text-slate-300 text-sm">Implementing and maintaining the localized RISC-V Open Hardware servers, guaranteeing strict Silicon Sovereignty and preventing black-box data exfiltration.</span>
+                    </li>
+                    <li class="bg-slate-800 p-4 rounded-lg border-l-2 border-orange-500">
+                        <strong class="text-orange-400 font-mono-tech text-sm block mb-1">Wajibu / SIP Team - Governance Lead</strong>
+                        <span class="text-slate-300 text-sm">Applying the mathematical logic of the 3-of-5 Human Veto to online moderation policies, ensuring cross-border utility from the EU to Tanzania.</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ✨ INTERACTIVE INTEGRITY WORKBENCH -->
+        <section id="workbench" class="relative overflow-hidden bg-gradient-to-br from-slate-900 to-cyan-900/20 rounded-3xl border-2 border-cyan-500/30 p-8 lg:p-12 shadow-[0_0_50px_-12px_rgba(14,165,233,0.3)]">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl font-extrabold text-white mb-4">✨ Interactive Integrity Workbench</h2>
+                    <p class="text-slate-400 text-sm uppercase tracking-widest font-mono-tech">Powered by Sovereign Intelligence &bull; Gemini LLM Integration</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                    <!-- Tool 1: Audit -->
+                    <div class="glass-card p-6 rounded-2xl flex flex-col h-full">
+                        <h3 class="text-lg font-bold text-white mb-4 flex items-center">
+                            <span class="mr-2">🔍</span> Constitutional Audit Simulator
+                        </h3>
+                        <p class="text-slate-400 text-xs mb-4">Test a proposed moderation policy or algorithmic decision against the SIP Constitution (Amanah, Shura, Anti-Capture).</p>
+                        
+                        <textarea id="auditInput" placeholder="Enter algorithmic logic or policy snippet... (e.g., 'Automatically demote any content containing the keyword [REDACTED] if flagged 3 times by anonymous reports.')" 
+                                  class="w-full h-32 bg-slate-900 border border-slate-700 rounded-lg p-3 text-sm text-slate-300 focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 outline-none mb-4 resize-none transition-all"></textarea>
+                        
+                        <button id="runAuditBtn" class="w-full py-3 bg-cyan-600 hover:bg-cyan-500 text-white font-bold rounded-lg transition-all flex items-center justify-center group">
+                            <span id="auditBtnText">Run Integrity Audit ✨</span>
+                        </button>
+
+                        <div id="auditResult" class="mt-4 p-4 bg-slate-900/80 rounded-lg border border-slate-800 text-sm text-slate-400 hidden h-48 overflow-y-auto custom-scrollbar">
+                            <!-- AI Result injected here -->
+                        </div>
+                    </div>
+
+                    <!-- Tool 2: Pitch Optimizer -->
+                    <div class="glass-card p-6 rounded-2xl flex flex-col h-full">
+                        <h3 class="text-lg font-bold text-white mb-4 flex items-center">
+                            <span class="mr-2">🎯</span> Sovereign Pitch Optimizer
+                        </h3>
+                        <p class="text-slate-400 text-xs mb-4">Generate an "Integrity-First" convergence pitch for specific stakeholders (e.g., EU Risk Managers, Youth Leaders).</p>
+                        
+                        <div class="space-y-3 mb-4">
+                            <input id="stakeholderInput" type="text" placeholder="Stakeholder (e.g. European Commission Advisor)" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 text-sm text-slate-300 outline-none">
+                            <input id="contextInput" type="text" placeholder="Local Context (e.g. Youth in Marseilles)" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 text-sm text-slate-300 outline-none">
+                        </div>
+
+                        <button id="runPitchBtn" class="w-full py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-lg transition-all flex items-center justify-center group">
+                            <span id="pitchBtnText">Optimize Proposal Logic ✨</span>
+                        </button>
+
+                        <div id="pitchResult" class="mt-4 p-4 bg-slate-900/80 rounded-lg border border-slate-800 text-sm text-slate-400 hidden h-48 overflow-y-auto custom-scrollbar">
+                            <!-- AI Result injected here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Strategic Alignment & ROI -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center pb-16">
+            <div>
+                <h2 class="text-3xl font-bold text-white mb-4 border-l-4 border-emerald-500 pl-4">5. Strategic Alignment & ROI</h2>
+                <p class="text-slate-300 mb-6 leading-relaxed">
+                    Why does this framework outcompete standard proposals? Traditional interventions focus on ephemeral <em>Media Literacy</em>. The SIP Multi-Tool delivers <strong>Technical Integrity</strong>. 
+                </p>
+                <p class="text-slate-300 mb-6 leading-relaxed">
+                    When evaluating the ISF criteria, the shift from policy-based patching to code-based governance provides an unassailable advantage in long-term sustainability. Once a community-led, hardware-secure server is built, it provides enduring <strong>Resource Sovereignty</strong> that long outlasts the grant cycle.
+                </p>
+            </div>
+            <div class="glass-card p-6 rounded-2xl">
+                <h3 class="text-center font-semibold text-slate-200 mb-2">Proposal Alignment Matrix vs. ISF Criteria</h3>
+                <div class="chart-container">
+                    <canvas id="radarChart"></canvas>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 6. Long-Term Impact -->
+        <section class="pb-20">
+            <div class="glass-card p-8 rounded-2xl max-w-4xl mx-auto">
+                <h3 class="text-center font-bold text-xl text-white mb-6">Long-Term Impact: Retention of Sovereign Capacity</h3>
+                <p class="text-center text-slate-400 text-sm mb-6 max-w-2xl mx-auto">
+                    Comparing the projected half-life of traditional educational interventions against the deployment of sovereign hardware nodes and institutional auditors.
+                </p>
+                <div class="large-chart-container">
+                    <canvas id="barChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 border-t border-slate-800 py-12 text-center">
+        <div class="max-w-3xl mx-auto px-6">
+            <h4 class="text-cyan-400 font-mono-tech text-lg mb-4">Audit the Spend. Secure the Logic.</h4>
+            <p class="text-slate-500 text-sm leading-relaxed mb-6">
+                The Sovereign Integrity Project transforms AI governance from an opaque corporate policy into an auditable, community-owned protocol. Designed to exceed the rigorous standards of EU Risk & Regulatory frameworks.
+            </p>
+            <div class="text-xs text-slate-600 font-mono-tech uppercase tracking-widest">
+                End of Briefing &bull; Systemic Firewall Active
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // --- Gemini API Logic ---
+        const apiKey = "";
+        const GEMINI_API_URL = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+
+        const SYSTEM_PROMPT = `You are the Sovereign Integrity Project (SIP) Governance AI.
+Your knowledge is based on:
+1. The SIP Constitution: 3-of-5 Human Veto, the Heartbeat Seat, Anti-Capture clauses, Silicon Ground (local sovereignty), and the Glass Ledger.
+2. The Secure Landing: Using RISC-V open hardware to eliminate backdoors.
+3. Bohmian Governance: Monitoring intent (Implicate Order) before manifest action.
+4. The ISF Funding Logic: Moving from "media literacy" to hardware-level integrity for the EU.
+Your tone is professional, technical, authoritative, and focused on "Silicon Sovereignty" and "Resource Integrity."`;
+
+        async function callGemini(userPrompt, resultElementId, btnTextId, originalBtnText) {
+            const resultBox = document.getElementById(resultElementId);
+            const btnText = document.getElementById(btnTextId);
+            
+            resultBox.classList.remove('hidden');
+            resultBox.innerHTML = '<div class="flex items-center"><div class="loading-spinner"></div><span>Processing through the Silicon Ground...</span></div>';
+            btnText.textContent = "Processing...";
+
+            const payload = {
+                contents: [{ parts: [{ text: userPrompt }] }],
+                systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] }
+            };
+
+            let delay = 1000;
+            for (let i = 0; i < 5; i++) {
+                try {
+                    const response = await fetch(GEMINI_API_URL, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (response.ok) {
+                        const data = await response.json();
+                        const output = data.candidates?.[0]?.content?.parts?.[0]?.text || "No response received.";
+                        resultBox.innerHTML = `<div class="prose prose-invert text-xs leading-relaxed font-mono-tech">${output.replace(/\n/g, '<br>')}</div>`;
+                        btnText.textContent = originalBtnText;
+                        return;
+                    }
+
+                    if (response.status === 429) {
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        delay *= 2;
+                        continue;
+                    }
+
+                    throw new Error(`API Error: ${response.status}`);
+                } catch (error) {
+                    if (i === 4) {
+                        resultBox.innerHTML = `<span class="text-red-400">Error connecting to the Integrity Ledger: ${error.message}. Please try again later.</span>`;
+                        btnText.textContent = originalBtnText;
+                    }
+                }
+            }
+        }
+
+        document.getElementById('runAuditBtn').addEventListener('click', () => {
+            const val = document.getElementById('auditInput').value;
+            if (!val) return;
+            const prompt = `Audit the following algorithmic policy or decision against the SIP Constitution and the principle of the "Safety Brake." Identify violations of Shura (consensus), Amanah (stewardship), or potential for Digital Colonialism. Policy: "${val}"`;
+            callGemini(prompt, 'auditResult', 'auditBtnText', 'Run Integrity Audit ✨');
+        });
+
+        document.getElementById('runPitchBtn').addEventListener('click', () => {
+            const stakeholder = document.getElementById('stakeholderInput').value;
+            const context = document.getElementById('contextInput').value;
+            if (!stakeholder || !context) return;
+            const prompt = `Generate a 2-paragraph "High Dimensional Convergence" pitch for the stakeholder "${stakeholder}" in the context of "${context}." Focus on how the SIP Multi-Tool provides "Technical Integrity" and "Silicon Sovereignty" over simple workshops. Use the "Sovereign Capacity" argument.`;
+            callGemini(prompt, 'pitchResult', 'pitchBtnText', 'Optimize Proposal Logic ✨');
+        });
+
+        // --- Charts and Visualizations (Original Logic) ---
+        const wrapText = (text) => {
+            if (text.length <= 16) return text;
+            const words = text.split(' ');
+            const lines = [];
+            let currentLine = '';
+            words.forEach(word => {
+                if ((currentLine + word).length > 16) {
+                    if (currentLine.trim() !== '') lines.push(currentLine.trim());
+                    currentLine = word + ' ';
+                } else {
+                    currentLine += word + ' ';
+                }
+            });
+            if (currentLine.trim() !== '') lines.push(currentLine.trim());
+            return lines.length > 1 ? lines : lines[0];
+        };
+
+        const standardTooltipConfig = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            },
+            backgroundColor: 'rgba(15, 23, 42, 0.9)',
+            titleColor: '#0ea5e9',
+            bodyColor: '#f8fafc',
+            borderColor: 'rgba(14, 165, 233, 0.3)',
+            borderWidth: 1,
+            padding: 10
+        };
+
+        const standardChartOptions = {
+            responsive: true,
+            maintainAspectRatio: false,
+            color: '#94a3b8',
+            plugins: {
+                legend: { labels: { color: '#cbd5e1', font: { family: "'Inter', sans-serif" } } },
+                tooltip: standardTooltipConfig
+            }
+        };
+
+        const donutLabels = ["Youth CSO (Citizen Auditors)", "Tech CSO (RISC-V Hardware)", "Governance Lead (SIP)"].map(wrapText);
+        new Chart(document.getElementById('donutChart'), {
+            type: 'doughnut',
+            data: {
+                labels: donutLabels,
+                datasets: [{
+                    data: [40, 35, 25],
+                    backgroundColor: ['#10b981', '#0ea5e9', '#f97316'],
+                    borderColor: '#0f172a',
+                    borderWidth: 2,
+                    hoverOffset: 4
+                }]
+            },
+            options: {
+                ...standardChartOptions,
+                cutout: '70%',
+                plugins: {
+                    ...standardChartOptions.plugins,
+                    legend: { position: 'bottom', labels: { color: '#cbd5e1', padding: 20 } }
+                }
+            }
+        });
+
+        const radarLabels = [
+            "Technical Integrity", 
+            "Hardware Sovereignty", 
+            "Community Resilience", 
+            "Cross-Border Utility", 
+            "Sustained Scalability"
+        ].map(wrapText);
+        
+        new Chart(document.getElementById('radarChart'), {
+            type: 'radar',
+            data: {
+                labels: radarLabels,
+                datasets: [
+                    {
+                        label: 'SIP Multi-Tool Framework',
+                        data: [95, 100, 90, 95, 90],
+                        backgroundColor: 'rgba(14, 165, 233, 0.2)',
+                        borderColor: '#0ea5e9',
+                        pointBackgroundColor: '#0ea5e9',
+                        pointBorderColor: '#fff',
+                        borderWidth: 2
+                    },
+                    {
+                        label: 'Standard Edu-Workshop Proposal',
+                        data: [30, 10, 60, 40, 35],
+                        backgroundColor: 'rgba(249, 115, 22, 0.1)',
+                        borderColor: '#f97316',
+                        pointBackgroundColor: '#f97316',
+                        pointBorderColor: '#fff',
+                        borderWidth: 2,
+                        borderDash: [5, 5]
+                    }
+                ]
+            },
+            options: {
+                ...standardChartOptions,
+                scales: {
+                    r: {
+                        angleLines: { color: 'rgba(148, 163, 184, 0.2)' },
+                        grid: { color: 'rgba(148, 163, 184, 0.2)' },
+                        pointLabels: { color: '#cbd5e1', font: { size: 11, family: "'Inter', sans-serif" } },
+                        ticks: { display: false, min: 0, max: 100 }
+                    }
+                }
+            }
+        });
+
+        const barLabels = ["Year 1 (Deployment)", "Year 2", "Year 3", "Year 5 (Post-Grant)"].map(wrapText);
+        new Chart(document.getElementById('barChart'), {
+            type: 'bar',
+            data: {
+                labels: barLabels,
+                datasets: [
+                    {
+                        label: 'Hardware Nodes & Auditors (SIP)',
+                        data: [100, 98, 95, 90],
+                        backgroundColor: '#0ea5e9',
+                        borderRadius: 4
+                    },
+                    {
+                        label: 'Media Literacy Retention',
+                        data: [100, 60, 35, 15],
+                        backgroundColor: '#475569',
+                        borderRadius: 4
+                    }
+                ]
+            },
+            options: {
+                ...standardChartOptions,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 100,
+                        grid: { color: 'rgba(148, 163, 184, 0.1)' },
+                        ticks: { color: '#94a3b8', callback: function(value) { return value + '%'; } },
+                        title: { display: true, text: 'Sovereign Capacity / Retention', color: '#64748b' }
+                    },
+                    x: {
+                        grid: { display: false },
+                        ticks: { color: '#cbd5e1' }
+                    }
+                }
+            }
+        });
+
+        function generateCluster(n, centerX, centerY, spread) {
+            let x = [], y = [];
+            for (let i = 0; i < n; i++) {
+                x.push(centerX + (Math.random() - 0.5) * spread);
+                y.push(centerY + (Math.random() - 0.5) * spread);
+            }
+            return {x, y};
+        }
+
+        const organic = generateCluster(300, 2, 2, 4);
+        const echoChamber = generateCluster(150, 7, 7, 1.5);
+        const algorithmPathX = [2, 3, 4, 5, 6, 7];
+        const algorithmPathY = [2, 2.5, 3.5, 5, 6.5, 7];
+
+        const traceOrganic = {
+            x: organic.x,
+            y: organic.y,
+            mode: 'markers',
+            type: 'scattergl',
+            name: 'Organic Discourse',
+            marker: { color: '#10b981', size: 4, opacity: 0.6 }
+        };
+
+        const traceEcho = {
+            x: echoChamber.x,
+            y: echoChamber.y,
+            mode: 'markers',
+            type: 'scattergl',
+            name: 'High-Arousal Silo',
+            marker: { color: '#f97316', size: 6, opacity: 0.9, line: {color: '#fff', width: 0.5} }
+        };
+        
+        const tracePath = {
+            x: algorithmPathX,
+            y: algorithmPathY,
+            mode: 'lines+markers',
+            type: 'scattergl',
+            name: 'Algorithmic Nudge Vector',
+            line: { color: '#0ea5e9', width: 3, dash: 'dot' },
+            marker: { color: '#0ea5e9', size: 8 }
+        };
+
+        const plotlyLayout = {
+            plot_bgcolor: 'transparent',
+            paper_bgcolor: 'transparent',
+            margin: { t: 20, b: 40, l: 40, r: 20 },
+            xaxis: { showgrid: true, gridcolor: 'rgba(148, 163, 184, 0.1)', zeroline: false, showticklabels: false, title: {text: 'User Vulnerability Vector (vu)', font: {color: '#64748b', size: 10}} },
+            yaxis: { showgrid: true, gridcolor: 'rgba(148, 163, 184, 0.1)', zeroline: false, showticklabels: false, title: {text: 'Content Engagement Vector (vi)', font: {color: '#64748b', size: 10}} },
+            legend: { font: { color: '#cbd5e1', size: 10 }, orientation: 'h', y: -0.15 },
+            hovermode: 'closest'
+        };
+
+        const plotlyConfig = {
+            displayModeBar: false, 
+            responsive: true 
+        };
+
+        Plotly.newPlot('scatterPlot', [traceOrganic, traceEcho, tracePath], plotlyLayout, plotlyConfig);
+    </script>
+</body>
+</html>
