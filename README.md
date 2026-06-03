@@ -3,7 +3,7 @@
 🛡️ SIS-1: The Sovereign Integrity Standard (v1.0-alpha)
 "Verification without Surveillance. Accountability through Math."
 📖 Introduction
-The Sovereign Integrity Standard (SIS-1) is a decentralized protocol designed to enforce the Magna Carta Silicium. It provides a technical bridge between Frontier AI developers and global regulators (UN/GDC).
+The Sovereign Integrity Standard (SIS-1) is a decentralized protocol designed to enforce the Sovereign Integrity Silicon. It provides a technical bridge between Frontier AI developers and global regulators (UN/GDC).
 In an era of "Black Box" AI, SIS-1 enables independent verification of model safety, fairness, and alignment without requiring access to proprietary weights or training data.
 🏗️ The Three Pillars of SIS-1
 1. The Glass Ledger (/ledger)
